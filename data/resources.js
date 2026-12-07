@@ -1904,5 +1904,55 @@ window.RESOURCES = [
       zh: "免費：文法解說、免費 Podcast 單集、單字卡、Wordle 和 App 的入門部分。Pro：每月 €10 或每年 €80（免費試用 7 天），包含完整 App、模擬考、附單字表的 Pro Podcast 和影片課程。線上團體課每期 €110–€198（5–8 堂），讀書會每次 €13。一對一課每堂 €65（55 分鐘），5 堂 €279，10 堂 €539；試上課（30 分鐘）€12.50。",
       nl: "Gratis: uitleg over grammatica, gratis afleveringen van de podcast, woordkaarten, Wordle en het begin van de app. Pro: €10 per maand of €80 per jaar (7 dagen gratis). Dan heb je de hele app, proefexamens, Pro-podcasts met woordenlijsten en de videocursussen. Groepscursus online: €110–€198 per cursus (5–8 lessen). Leesclub: €13 per keer. Privéles: €65 per les (55 minuten), 5 lessen voor €279 of 10 lessen voor €539. Proefles (30 minuten): €12,50."
     }
+  },
+  {
+    id: "inburgering-mock",
+    name: "InburgeringMock",
+    kind: "app",
+    categories: ["practice"],
+    region: "online",
+    variants: ["nl"],
+    cities: [],
+    formats: ["self"],
+    focus: ["exam", "reading"],
+    levels: ["A1", "A2"],
+    cost: [0, 7],
+    hours: [2, 8],
+    url: "https://inburgeringmock.com/",
+    note: {
+      en: "Practice exams for the inburgering exam at A2: KNM (knowledge of Dutch society, 8 themes) and Reading (Lezen). Questions are in Dutch, with explanations in English. Start with a free 10-question test, no login needed. Not an official DUO site.",
+      zh: "入籍考試（inburgering）A2 程度的模擬考：KNM（荷蘭社會知識，8 個主題）和閱讀（Lezen）。題目是荷語，附英文解說。可以先做免費的 10 題測驗，不需註冊。這不是 DUO 官方網站。",
+      nl: "Proefexamens voor het inburgeringsexamen op A2: KNM (kennis van de Nederlandse maatschappij, 8 thema's) en Lezen. De vragen zijn in het Nederlands. De uitleg is in het Engels. Begin met een gratis test van 10 vragen. Je hoeft niet in te loggen. Dit is geen website van DUO."
+    },
+    price: {
+      en: "Free: a 10-question test (KNM and Reading). One-time payment, no subscription: $19 for 90 days with 6 timed mock exams (3 KNM, 3 Reading), or $29 for a year with a KNM summary guide.",
+      zh: "免費：10 題測驗（KNM 和閱讀）。一次付費，不是訂閱制：$19 可使用 90 天，含 6 份計時模擬考（3 份 KNM、3 份閱讀）；或 $29 可使用一年，另附 KNM 重點整理。",
+      nl: "Gratis: een test van 10 vragen (KNM en Lezen). Je betaalt één keer, geen abonnement: $19 voor 90 dagen, met 6 proefexamens met tijd (3 KNM, 3 Lezen). Of $29 voor een jaar, met een samenvatting van KNM."
+    }
+  },
+  {
+    id: "chickytutor",
+    name: "ChickyTutor",
+    kind: "ai",
+    categories: ["app", "practice"],
+    region: "online",
+    variants: ["nl"],
+    cities: [],
+    formats: ["self"],
+    focus: ["speaking"],
+    levels: ["A1", "C1"],
+    cost: [0, 15],
+    hours: [1, 8],
+    url: "https://www.chickytutor.com/impromptu/dutch",
+    note: {
+      en: "An AI speaking partner for many languages, including Dutch. In the impromptu practice you pick one of 32 Dutch topics, answer out loud for up to 90 seconds without preparing, and get a report with your transcript, scores for grammar, vocabulary and structure, pronunciation and one thing to improve. Then you try again.",
+      zh: "支援多種語言（包括荷語）的 AI 口說練習夥伴。在即興練習中，從 32 個荷語題目中選一個，不準備、直接開口回答最多 90 秒，之後會收到報告：你的逐字稿、文法、詞彙和結構的分數、發音，以及一個可以改進的地方。然後再試一次。",
+      nl: "Een AI-partner om te spreken, in veel talen, ook in het Nederlands. Je kiest een van de 32 onderwerpen en je antwoordt hardop, zonder voorbereiding, tot 90 seconden. Je krijgt een verslag: wat je zei, punten voor grammatica, woorden en opbouw, je uitspraak en één tip. Daarna probeer je het nog een keer."
+    },
+    price: {
+      en: "Free: limited speaking practice. Unlimited: €8 a week, €15 a month, €100 a year, or €270 once for life (sometimes €180).",
+      zh: "免費：有限次數的口說練習。無限使用：每週 €8、每月 €15、每年 €100，或一次付 €270 終身使用（有時優惠價 €180）。",
+      nl: "Gratis: een beetje oefenen met spreken. Onbeperkt: €8 per week, €15 per maand, €100 per jaar, of één keer €270 voor altijd (soms €180)."
+    }
   }
 ];
