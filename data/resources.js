@@ -1914,7 +1914,7 @@ window.RESOURCES = [
     variants: ["nl"],
     cities: [],
     formats: ["self"],
-    focus: ["exam", "reading"],
+    focus: ["exam"],
     levels: ["A1", "A2"],
     cost: [0, 7],
     hours: [2, 8],
