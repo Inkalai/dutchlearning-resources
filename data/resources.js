@@ -1954,5 +1954,30 @@ window.RESOURCES = [
       zh: "免費：有限次數的口說練習。無限使用：每週 €8、每月 €15、每年 €100，或一次付 €270 終身使用（有時優惠價 €180）。",
       nl: "Gratis: een beetje oefenen met spreken. Onbeperkt: €8 per week, €15 per maand, €100 per jaar, of één keer €270 voor altijd (soms €180)."
     }
+  },
+  {
+    id: "inburgerify",
+    name: "Inburgerify",
+    kind: "app",
+    categories: ["app", "practice"],
+    region: "online",
+    variants: ["nl"],
+    cities: [],
+    formats: ["self"],
+    focus: ["exam"],
+    levels: ["A0", "B1"],
+    cost: [0, 8],
+    hours: [4, 20],
+    url: "https://inburgerify.nl/en/premium",
+    note: {
+      en: "An app to prepare for the basic exam abroad (A1), the inburgering exam (A2) and Staatsexamen NT2 Programme I (B1), with KNM and KNS. 75 lessons from A0 to B1, over 3,500 exercises for reading, listening, writing and speaking with instant feedback, 2,000 words with flashcards, a study plan and 3 full mock exams for each route. Explanations in English, Spanish, Ukrainian, Arabic and Turkish. Works on phone and computer.",
+      zh: "準備海外基礎考試（A1）、入籍考試（inburgering，A2）和 Staatsexamen NT2 Programme I（B1）的 App，包含 KNM 和 KNS。75 堂課從 A0 到 B1，超過 3,500 題閱讀、聽力、寫作和口說練習，答題後立即回饋；2,000 個單字附單字卡、學習計畫，每條路線各有 3 份完整模擬考。解說提供英文、西班牙文、烏克蘭文、阿拉伯文和土耳其文。手機和電腦都能用。",
+      nl: "Een app om te oefenen voor het basisexamen in het buitenland (A1), het inburgeringsexamen (A2) en Staatsexamen NT2 Programma I (B1). Ook KNM en KNS. Er zijn 75 lessen van A0 tot B1. Er zijn meer dan 3.500 oefeningen voor lezen, luisteren, schrijven en spreken. Je krijgt meteen feedback. Je leert 2.000 woorden met flashcards. Er is een studieplan en voor elk examen 3 proefexamens. De uitleg is ook in het Engels, Spaans, Oekraïens, Arabisch en Turks. Het werkt op je telefoon en computer."
+    },
+    price: {
+      en: "Free to try. Premium (all lessons, exercises and mock exams): €7.99 a month, €19.99 for 3 months or €59.99 a year. December 2026 offer: 50% off for as long as you stay (€3.99, €9.99 or €29.99), first payment on 1 January 2027.",
+      zh: "可免費試用。Premium（所有課程、練習和模擬考）：每月 €7.99、3 個月 €19.99 或每年 €59.99。2026 年 12 月優惠：只要持續訂閱就享 5 折（€3.99、€9.99 或 €29.99），2027 年 1 月 1 日才開始扣款。",
+      nl: "Je kunt het gratis proberen. Premium (alle lessen, oefeningen en proefexamens): €7,99 per maand, €19,99 voor 3 maanden of €59,99 per jaar. Actie in december 2026: 50% korting zo lang je blijft (€3,99, €9,99 of €29,99). Je betaalt pas op 1 januari 2027."
+    }
   }
 ];
