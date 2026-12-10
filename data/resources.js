@@ -1473,7 +1473,7 @@ window.RESOURCES = [
     id: "nederlessen",
     name: "Nederlessen (Joram)",
     kind: "creator",
-    categories: ["instagram", "courses", "app"],
+    categories: ["instagram", "courses"],
     region: "online",
     variants: ["nl"],
     cities: [],
