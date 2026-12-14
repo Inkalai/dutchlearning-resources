@@ -330,9 +330,9 @@ window.RESOURCES = [
       nl: "Centra voor Volwassenenonderwijs in Vlaanderen. De overheid betaalt mee, dus de NT2-cursussen zijn goedkoop. Het Huis van het Nederlands of Atlas kan je doorsturen."
     },
     price: {
-      en: "€1.50 per lesson hour at the first level (max €180 in total), €0.60 per hour at higher levels, €0.30 with some reductions. Free with an inburgering contract or certificate. Books are extra.",
-      zh: "第一級每上課時數 €1.50（總額上限 €180），較高級別每小時 €0.60，部分減免者每小時 €0.30。持有融入合約或證明者免費。教材另計。",
-      nl: "Eerste niveau: €1,50 per lesuur (samen maximaal €180). Hogere niveaus: €0,60 per uur, soms €0,30. Gratis met een inburgeringscontract of -attest. Boeken betaal je zelf."
+      en: "€1.50 per lesson hour at the first level (max €180 in total), €0.60 per hour at higher levels (max €300 per course per semester), €0.30 with some reductions. With an inburgering contract or certificate, higher levels are free; the first level is free only if you signed the contract before 1 September 2023, live in Brussels, or are 16–18. Books are extra.",
+      zh: "第一級每上課時數 €1.50（總額上限 €180），較高級別每小時 €0.60（每門課每學期上限 €300），部分減免者每小時 €0.30。持有融入合約或證明者，較高級別免費；第一級只有在 2023 年 9 月 1 日前簽約、住在布魯塞爾或 16–18 歲時才免費。教材另計。",
+      nl: "Eerste niveau: €1,50 per lesuur (samen maximaal €180). Hogere niveaus: €0,60 per uur (maximaal €300 per cursus per semester), soms €0,30. Heb je een inburgeringscontract of -attest? Dan zijn hogere niveaus gratis. Het eerste niveau is alleen gratis als je het contract voor 1 september 2023 tekende, in Brussel woont of 16 tot 18 jaar bent. Boeken betaal je zelf."
     }
   },
   {
@@ -395,7 +395,7 @@ window.RESOURCES = [
       zh: "由各地非營利機構開設的平價晚間團體班，荷蘭大多數城市都有。價格和時間依城市而異。",
       nl: "Goedkope groepscursussen in de avond, in de meeste Nederlandse steden. Prijzen en lestijden zijn per stad anders."
     },
-    price: { en: "Den Haag A1: €265 for 8 × 3 h (autumn 2026). Amsterdam A0–A1 (January 2027, 12 × 2.5 h): €542.50 in class, €423.50 online.", zh: "海牙 A1：8 堂 × 3 小時共 €265（2026 秋季）。阿姆斯特丹 A0–A1（2027 年 1 月，12 堂 × 2.5 小時）：實體 €542.50，線上 €423.50。", nl: "Den Haag A1: €265 voor 8 lessen van 3 uur (najaar 2026). Amsterdam A0–A1 (januari 2027, 12 lessen van 2,5 uur): €542,50 in de klas, €423,50 online." }
+    price: { en: "Den Haag A1: €265 for 8 × 3 h (January 2027). Amsterdam A0–A1 (January 2027, 12 × 2.5 h): €542.50 in class, €423.50 online.", zh: "海牙 A1：8 堂 × 3 小時共 €265（2027 年 1 月）。阿姆斯特丹 A0–A1（2027 年 1 月，12 堂 × 2.5 小時）：實體 €542.50，線上 €423.50。", nl: "Den Haag A1: €265 voor 8 lessen van 3 uur (januari 2027). Amsterdam A0–A1 (januari 2027, 12 lessen van 2,5 uur): €542,50 in de klas, €423,50 online." }
   },
   {
     id: "uva-talen",
@@ -466,7 +466,7 @@ window.RESOURCES = [
       zh: "鹿特丹伊拉斯謨大學的荷語課程，對外開放。EUR 國際學生在 A1 可享一次大幅優惠價。",
       nl: "Cursussen Nederlands van de Erasmus Universiteit Rotterdam. Iedereen mag meedoen. Internationale studenten van de EUR betalen veel minder, één keer, voor A1."
     },
-    price: { en: "A1 course (10 weeks): €50 once for international EUR students (e-book included), €299 for EUR students and staff, €425 for others. Materials about €50 extra. All groups are full at the moment.", zh: "A1 課程（10 週）：EUR 國際學生限一次 €50（含電子書），EUR 學生和員工 €299，其他人 €425。教材約 €50 另計。目前所有班級已額滿。", nl: "Cursus A1 (10 weken): €50 voor internationale EUR-studenten (één keer, met e-book). €299 voor studenten en medewerkers van de EUR. €425 voor anderen. Boeken ongeveer €50 extra. Alle groepen zijn nu vol." }
+    price: { en: "A1 course (10 weeks): €50 once for international EUR students (e-book included), €299 for EUR students and staff, €425 for others. Materials about €50 extra. All groups are full and the waiting list is closed.", zh: "A1 課程（10 週）：EUR 國際學生限一次 €50（含電子書），EUR 學生和員工 €299，其他人 €425。教材約 €50 另計。目前所有班級已額滿，候補名單也已關閉。", nl: "Cursus A1 (10 weken): €50 voor internationale EUR-studenten (één keer, met e-book). €299 voor studenten en medewerkers van de EUR. €425 voor anderen. Boeken ongeveer €50 extra. Alle groepen zijn nu vol. De wachtlijst is ook dicht." }
   },
   {
     id: "wur-into",
@@ -508,9 +508,9 @@ window.RESOURCES = [
       nl: "Het talencentrum van de KU Leuven. Nederlands in 6 niveaus, in kleine groepen. Ook lessen uitspraak, online schrijven en een zomercursus. Ook voor volwassenen die niet aan de universiteit studeren."
     },
     price: {
-      en: "Per module: €300 (levels 1–3) or €320 (levels 4–6) for external students, €175–195 for KU Leuven students and staff. Syllabus included at levels 4–6; at levels 1–3 the book is extra (€35–68). Summer course €460–480. Free for Erasmus students (textbook €29–38).",
-      zh: "每個模組：校外學員 €300（1–3 級）或 €320（4–6 級），KU Leuven 學生與教職員 €175–195。4–6 級含講義；1–3 級課本另計（€35–68）。暑期課程 €460–480。Erasmus 學生免費（課本 €29–38）。",
-      nl: "Per module: €300 (niveau 1–3) of €320 (niveau 4–6). Studenten en personeel van de KU Leuven: €175–195. Niveau 4–6: boek inbegrepen. Niveau 1–3: boek extra (€35–68). Zomercursus €460–480. Gratis voor Erasmusstudenten (boek €29–38)."
+      en: "Per module: €300 (levels 1–3) or €320 (levels 4–6) for external students, €175–195 for KU Leuven students and staff. Syllabus included at levels 4–6; at levels 1–3 the book is extra (€35–68). Summer course €460–480. Free for Erasmus students (textbook €29–39).",
+      zh: "每個模組：校外學員 €300（1–3 級）或 €320（4–6 級），KU Leuven 學生與教職員 €175–195。4–6 級含講義；1–3 級課本另計（€35–68）。暑期課程 €460–480。Erasmus 學生免費（課本 €29–39）。",
+      nl: "Per module: €300 (niveau 1–3) of €320 (niveau 4–6). Studenten en personeel van de KU Leuven: €175–195. Niveau 4–6: boek inbegrepen. Niveau 1–3: boek extra (€35–68). Zomercursus €460–480. Gratis voor Erasmusstudenten (boek €29–39)."
     }
   },
   {
@@ -1075,9 +1075,9 @@ window.RESOURCES = [
       nl: "Een grote groep op Instagram (meer dan 230.000 volgers). Met een betaald abonnement (Road to Dutch Fluency) krijg je elke dag live lessen op verschillende niveaus. Ook activiteiten in het echt."
     },
     price: {
-      en: "Subscription €119 a month. 8 private classes €399. 6-month package with 24 private classes €1,699. Immersion day in Amsterdam (9 January) €150.",
-      zh: "訂閱每月 €119。8 堂私人課 €399。含 24 堂私人課的 6 個月套裝 €1,699。阿姆斯特丹沉浸式工作坊日（1 月 9 日）€150。",
-      nl: "Abonnement: €119 per maand. 8 privélessen: €399. Pakket van 6 maanden met 24 privélessen: €1.699. Dag met workshops in Amsterdam (9 januari): €150."
+      en: "Subscription €119 a month. 8 private classes €399. 6-month package with 24 private classes €1,699.",
+      zh: "訂閱每月 €119。8 堂私人課 €399。含 24 堂私人課的 6 個月套裝 €1,699。",
+      nl: "Abonnement: €119 per maand. 8 privélessen: €399. Pakket van 6 maanden met 24 privélessen: €1.699."
     }
   },
   {
@@ -1250,14 +1250,14 @@ window.RESOURCES = [
     instagram: "https://www.instagram.com/jedutchy/",
     youtube: "https://www.youtube.com/playlist?list=PL7drhxb9NXujvRqecL7D9R4qFHiTp6FnQ",
     note: {
-      en: "A native Dutch teacher offering online group courses, private lessons, a conversation-training subscription and an inburgering masterclass. The free podcast Slow Dutch with JeDutchy on YouTube has short listening episodes at A1–A2 level about daily life, Dutch culture and fairy tales, spoken slowly.",
-      zh: "以荷語為母語的老師，提供線上團體課、一對一課程、會話訓練訂閱與融入考試大師班。YouTube 上的免費 Podcast「Slow Dutch with JeDutchy」提供 A1–A2 程度的短篇聽力單元，以慢速荷語介紹日常生活、荷蘭文化和童話故事。",
-      nl: "Een docent met Nederlands als moedertaal. Online groepscursussen, privélessen, een abonnement om te oefenen met praten en een masterclass inburgering. Op YouTube is er ook een gratis podcast: Slow Dutch with JeDutchy. Korte afleveringen op niveau A1–A2 over het dagelijks leven, Nederland en sprookjes. Er wordt langzaam gepraat."
+      en: "A native Dutch teacher offering online group courses, private lessons and a conversation-training subscription. The free podcast Slow Dutch with JeDutchy on YouTube has short listening episodes at A1–A2 level about daily life, Dutch culture and fairy tales, spoken slowly.",
+      zh: "以荷語為母語的老師，提供線上團體課、一對一課程與會話訓練訂閱。YouTube 上的免費 Podcast「Slow Dutch with JeDutchy」提供 A1–A2 程度的短篇聽力單元，以慢速荷語介紹日常生活、荷蘭文化和童話故事。",
+      nl: "Een docent met Nederlands als moedertaal. Online groepscursussen, privélessen en een abonnement om te oefenen met praten. Op YouTube is er ook een gratis podcast: Slow Dutch with JeDutchy. Korte afleveringen op niveau A1–A2 over het dagelijks leven, Nederland en sprookjes. Er wordt langzaam gepraat."
     },
     price: {
-      en: "Slow Dutch podcast free. Group courses €650. Private lesson bundles: 1 month with 4 × 60 min €495 or 4 × 90 min €749, 2 months with 8 × 60 min €975 or 8 × 90 min €1,099. Trial lesson €50 (with a €25 discount code for a course). Conversation training €100 a month (8 sessions). Inburgering masterclass €100.",
-      zh: "Slow Dutch Podcast 免費。團體課 €650。一對一套裝課：1 個月 4 × 60 分鐘 €495 或 4 × 90 分鐘 €749，2 個月 8 × 60 分鐘 €975 或 8 × 90 分鐘 €1,099。試聽課 €50（附 €25 課程折扣碼）。會話訓練每月 €100（8 堂）。融入考試大師班 €100。",
-      nl: "Podcast Slow Dutch: gratis. Groepscursus €650. Privélessen: 1 maand met 4 × 60 minuten €495 of 4 × 90 minuten €749. 2 maanden met 8 × 60 minuten €975 of 8 × 90 minuten €1.099. Proefles €50 (je krijgt €25 korting op een cursus). Praattraining €100 per maand (8 keer). Masterclass inburgering €100."
+      en: "Slow Dutch podcast free. Group courses €650. Private lesson bundles: 1 month with 4 × 60 min €495 or 4 × 90 min €749, 2 months with 8 × 60 min €975 or 8 × 90 min €1,099. Trial lesson €50 (with a €25 discount code for a course). Conversation training €100 a month (8 sessions).",
+      zh: "Slow Dutch Podcast 免費。團體課 €650。一對一套裝課：1 個月 4 × 60 分鐘 €495 或 4 × 90 分鐘 €749，2 個月 8 × 60 分鐘 €975 或 8 × 90 分鐘 €1,099。試聽課 €50（附 €25 課程折扣碼）。會話訓練每月 €100（8 堂）。",
+      nl: "Podcast Slow Dutch: gratis. Groepscursus €650. Privélessen: 1 maand met 4 × 60 minuten €495 of 4 × 90 minuten €749. 2 maanden met 8 × 60 minuten €975 of 8 × 90 minuten €1.099. Proefles €50 (je krijgt €25 korting op een cursus). Praattraining €100 per maand (8 keer)."
     }
   },
   {
@@ -1490,9 +1490,9 @@ window.RESOURCES = [
       nl: "Joram geeft online les in kleine groepen (maximaal 4) en privélessen spreken, ook voor inburgering en het Staatsexamen NT2. Hij verkoopt ook pdf's om zelf te leren: verhalen met grammatica (A1–B1+), gidsen voor spreken, een gids voor werkwoorden en een oefenboek voor het KNM-examen. Er zijn ook gratis spiekbriefjes."
     },
     price: {
-      en: "Small group €249 for 8 sessions. Private speaking lessons: price on request (ask for a quote). Self-study PDFs €5–17.50 (KNM book €9.99), with two free guides.",
-      zh: "小班課 8 堂 €249。一對一口說課：價格需詢價。自學 PDF €5–17.50（KNM 書 €9.99），另有兩份免費指南。",
-      nl: "Kleine groep: €249 voor 8 lessen. Privéles spreken: vraag de prijs aan. Pdf's €5–17,50 (KNM-boek €9,99), en twee gratis gidsen."
+      en: "Small group €249 for 8 sessions. Private speaking lessons: price on request (ask for a quote). Self-study PDFs €5–19.50 (KNM book €9.99), with two free guides.",
+      zh: "小班課 8 堂 €249。一對一口說課：價格需詢價。自學 PDF €5–19.50（KNM 書 €9.99），另有兩份免費指南。",
+      nl: "Kleine groep: €249 voor 8 lessen. Privéles spreken: vraag de prijs aan. Pdf's €5–19,50 (KNM-boek €9,99), en twee gratis gidsen."
     }
   },
   {
@@ -1515,9 +1515,9 @@ window.RESOURCES = [
       nl: "Een taalschool in Utrecht. Groepscursussen van beginner tot B1, intensieve zomercursussen, praatcursussen, inburgeringscursussen en privéles in de klas of via Zoom."
     },
     price: {
-      en: "Group courses from €350 (books extra). Summer intensives €350 for 24 hours up to €1,159 for 96 hours. Inburgering from A0 to B1: €3,366 for 264 hours (about €12.75 an hour). Individual lessons in packages of 5 or more.",
-      zh: "團體課 €350 起（教材另計）。暑期密集班 24 小時 €350 到 96 小時 €1,159。融入課程 A0 到 B1：264 小時 €3,366（每小時約 €12.75）。一對一課以 5 堂以上套裝購買。",
-      nl: "Groepscursus vanaf €350 (boeken extra). Zomer intensief: €350 voor 24 uur tot €1.159 voor 96 uur. Inburgeringscursus van A0 tot B1: €3.366 voor 264 uur (ongeveer €12,75 per uur). Privéles in pakketten van 5 lessen of meer."
+      en: "Group courses from €350 (books extra). Summer intensives €350 for 24 hours up to €1,159 for 96 hours. Inburgering courses €17 an hour, materials included (120 lesson hours for A0–A2 and 120 for B1). Individual lessons in packages of 5 or more.",
+      zh: "團體課 €350 起（教材另計）。暑期密集班 24 小時 €350 到 96 小時 €1,159。融入課程每小時 €17，含教材（A0–A2 為 120 課時，B1 也是 120 課時）。一對一課以 5 堂以上套裝購買。",
+      nl: "Groepscursus vanaf €350 (boeken extra). Zomer intensief: €350 voor 24 uur tot €1.159 voor 96 uur. Inburgeringscursus: €17 per uur, met lesmateriaal (120 lesuren voor A0–A2 en 120 voor B1). Privéles in pakketten van 5 lessen of meer."
     }
   },
   {
@@ -1640,9 +1640,9 @@ window.RESOURCES = [
       nl: "Een app voor mensen die in Nederland wonen, van A0 tot C1. Met lessen, woordspelletjes, flashcards om elke dag te herhalen, podcasts en een quiz over cultuur. Premium heeft ook gesprekken met AI, een score voor je uitspraak en oefenen voor het inburgeringsexamen. Niet van DUO. De app is er in verschillende talen."
     },
     price: {
-      en: "Free basics. Plus from €7.99 a month. Premium €12.99 a month, €29.99 for 3 months, or €69.99–89.99 a year (App Store, Netherlands).",
-      zh: "基本功能免費。Plus 每月 €7.99 起。Premium 每月 €12.99、3 個月 €29.99，或每年 €69.99–89.99（荷蘭 App Store）。",
-      nl: "Basis gratis. Plus vanaf €7,99 per maand. Premium: €12,99 per maand, €29,99 voor 3 maanden of €69,99–89,99 per jaar (App Store, Nederland)."
+      en: "Free basics. Premium €12.99 a month or €79.99 a year (7 days free).",
+      zh: "基本功能免費。Premium 每月 €12.99 或每年 €79.99（免費試用 7 天）。",
+      nl: "Basis gratis. Premium: €12,99 per maand of €79,99 per jaar (7 dagen gratis)."
     }
   },
   {
@@ -1900,9 +1900,9 @@ window.RESOURCES = [
       nl: "Gratis uitleg over grammatica in het Engels, een podcast (A1–B2, meer dan 150 afleveringen met de tekst erbij), woordkaarten met geluid en elke dag een Nederlandse Wordle. In de app Learn Dutch volg je een route van A0 tot B2, of voor Inburgering A2/B1 en Staatsexamen NT2 I/II, met proefexamens. Er zijn ook kleine groepslessen via Zoom met een docent, van A2 (praten) tot B2/C1."
     },
     price: {
-      en: "Free: grammar guides, free podcast episodes, flashcards, Wordle and the first steps in the app. Pro: €10 a month or €80 a year (7 days free), with the full app, practice exams, Pro podcasts with word lists and the video courses. Live group courses €110–€198 per course (5–8 lessons), reading club €13 a session. Private lessons €65 per lesson (55 minutes), 5 for €279 or 10 for €539; trial lesson (30 minutes) €12.50.",
-      zh: "免費：文法解說、免費 Podcast 單集、單字卡、Wordle 和 App 的入門部分。Pro：每月 €10 或每年 €80（免費試用 7 天），包含完整 App、模擬考、附單字表的 Pro Podcast 和影片課程。線上團體課每期 €110–€198（5–8 堂），讀書會每次 €13。一對一課每堂 €65（55 分鐘），5 堂 €279，10 堂 €539；試上課（30 分鐘）€12.50。",
-      nl: "Gratis: uitleg over grammatica, gratis afleveringen van de podcast, woordkaarten, Wordle en het begin van de app. Pro: €10 per maand of €80 per jaar (7 dagen gratis). Dan heb je de hele app, proefexamens, Pro-podcasts met woordenlijsten en de videocursussen. Groepscursus online: €110–€198 per cursus (5–8 lessen). Leesclub: €13 per keer. Privéles: €65 per les (55 minuten), 5 lessen voor €279 of 10 lessen voor €539. Proefles (30 minuten): €12,50."
+      en: "Free: grammar guides, free podcast episodes, flashcards, Wordle and the first steps in the app. Pro: €10 a month or €80 a year (7 days free), with the full app, practice exams, Pro podcasts with word lists and the video courses. Live group courses €110–€193 per course (5–8 lessons), reading club €13 a session. Private lessons €65 per lesson (55 minutes), 5 for €279 or 10 for €539; trial lesson (30 minutes) €12.50.",
+      zh: "免費：文法解說、免費 Podcast 單集、單字卡、Wordle 和 App 的入門部分。Pro：每月 €10 或每年 €80（免費試用 7 天），包含完整 App、模擬考、附單字表的 Pro Podcast 和影片課程。線上團體課每期 €110–€193（5–8 堂），讀書會每次 €13。一對一課每堂 €65（55 分鐘），5 堂 €279，10 堂 €539；試上課（30 分鐘）€12.50。",
+      nl: "Gratis: uitleg over grammatica, gratis afleveringen van de podcast, woordkaarten, Wordle en het begin van de app. Pro: €10 per maand of €80 per jaar (7 dagen gratis). Dan heb je de hele app, proefexamens, Pro-podcasts met woordenlijsten en de videocursussen. Groepscursus online: €110–€193 per cursus (5–8 lessen). Leesclub: €13 per keer. Privéles: €65 per les (55 minuten), 5 lessen voor €279 of 10 lessen voor €539. Proefles (30 minuten): €12,50."
     }
   },
   {
