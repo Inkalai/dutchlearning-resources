@@ -15,5 +15,5 @@ window.SITE_CONFIG = {
   githubRepo: "Inkalai/dutchlearning-resources",
 
   // Date shown as "Last checked" in the footer.
-  lastReviewed: "2026-12-14"
+  lastReviewed: "2026-12-21"
 };
