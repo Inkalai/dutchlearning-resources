@@ -1979,5 +1979,26 @@ window.RESOURCES = [
       zh: "可免費試用。Premium（所有課程、練習和模擬考）：每月 €7.99、3 個月 €19.99 或每年 €59.99。2026 年 12 月優惠：只要持續訂閱就享 5 折（€3.99、€9.99 或 €29.99），2027 年 1 月 1 日才開始扣款。",
       nl: "Je kunt het gratis proberen. Premium (alle lessen, oefeningen en proefexamens): €7,99 per maand, €19,99 voor 3 maanden of €59,99 per jaar. Actie in december 2026: 50% korting zo lang je blijft (€3,99, €9,99 of €29,99). Je betaalt pas op 1 januari 2027."
     }
+  },
+  {
+    id: "radio-biz",
+    name: "Radio Biz",
+    kind: "media",
+    categories: ["news"],
+    region: "online",
+    variants: ["be"],
+    cities: [],
+    formats: ["self"],
+    focus: ["listening"],
+    levels: ["B1", "C2"],
+    cost: [0, 0],
+    hours: [1, 40],
+    url: "https://radio-biz.be/nl/",
+    note: {
+      en: "Listen to Belgian radio online for free, without an account: over 140 Dutch-language stations, from VRT (Radio 1, Radio 2, Studio Brussel, MNM, Klara) to local Flemish stations. Filter by language (Nederlands), genre, news and talk, or city to hear Flemish Dutch from your region. Talk radio is at native speed, so it suits B1 and up; music stations are easy background listening at any level.",
+      zh: "免費在線收聽比利時電台，不需註冊：超過 140 個荷語電台，從 VRT（Radio 1、Radio 2、Studio Brussel、MNM、Klara）到法蘭德斯各地的地方電台。可以依語言（Nederlands）、音樂類型、新聞與談話節目或城市篩選，聽聽你所在地區的法蘭德斯荷語。談話節目是母語者的正常語速，適合 B1 以上；音樂電台則適合任何程度當背景音聽。",
+      nl: "Luister gratis naar Belgische radio op internet. Je hoeft geen account te maken. Er zijn meer dan 140 zenders in het Nederlands, van VRT (Radio 1, Radio 2, Studio Brussel, MNM, Klara) tot lokale zenders in Vlaanderen. Kies een taal (Nederlands), een soort muziek, nieuws en gesprekken, of een stad. Zo hoor je het Vlaams uit je regio. Op praatradio praten ze snel, dus dat is goed vanaf B1. Muziekzenders kun je op elk niveau op de achtergrond aanzetten."
+    },
+    price: { en: "Free, no registration needed.", zh: "免費，不需註冊。", nl: "Gratis. Je hoeft je niet te registreren." }
   }
 ];
