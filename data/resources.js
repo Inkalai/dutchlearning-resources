@@ -433,7 +433,7 @@ window.RESOURCES = [
     formats: ["self", "inperson", "online"],
     focus: ["speaking", "listening", "reading", "writing", "grammar", "exam"],
     levels: ["A0", "C1"],
-    cost: [110, 540],
+    cost: [110, 565],
     hours: [8, 40],
     url: "https://www.babel.nl/cursus/",
     note: {
@@ -442,9 +442,9 @@ window.RESOURCES = [
       nl: "Een taalschool in Utrecht. Cursussen van beginner tot C1, in de klas of online. Ook praatcursussen, online leren en training voor het Staatsexamen."
     },
     price: {
-      en: "Per course: e-learning from €99, conversation €295, A0–A1 €550, advanced 9-week courses €795, full A0–A2 or B1–B2 €1,075, Staatsexamen training €565–590.",
-      zh: "每期課程：線上自學 €99 起、會話課 €295、A0–A1 €550、9 週高級課程 €795、完整 A0–A2 或 B1–B2 €1,075、國家考試訓練 €565–590。",
-      nl: "Per cursus: online leren vanaf €99, praatcursus €295, A0–A1 €550, cursus van 9 weken voor gevorderden €795, A0–A2 of B1–B2 €1.075, Staatsexamen €565–590."
+      en: "Per course: e-learning from €99, conversation €495, A0–A1 or A1–A2 €575, advanced B2+ courses €795, full A0–A2, A2–B1 or B1–B2 €1,125, Staatsexamen training €595.",
+      zh: "每期課程：線上自學 €99 起、會話課 €495、A0–A1 或 A1–A2 €575、高級課程（B2 以上）€795、完整 A0–A2、A2–B1 或 B1–B2 €1,125、國家考試訓練 €595。",
+      nl: "Per cursus: online leren vanaf €99, praatcursus €495, A0–A1 of A1–A2 €575, cursus voor gevorderden (vanaf B2) €795, A0–A2, A2–B1 of B1–B2 €1.125, Staatsexamen €595."
     }
   },
   {
@@ -574,7 +574,7 @@ window.RESOURCES = [
     formats: ["inperson"],
     focus: ["speaking", "listening", "reading", "writing", "grammar"],
     levels: ["A0", "C1"],
-    cost: [585, 5315],
+    cost: [585, 5485],
     hours: [16, 50],
     url: "https://www.reginacoeli.com/language-courses/fees.html",
     note: {
@@ -583,9 +583,9 @@ window.RESOURCES = [
       nl: "Een bekend talencentrum in Vught. Je woont er en leert de hele dag, meestal alleen met een docent. Vaak betaalt de werkgever. Er zijn ook kleine avondgroepen op de High Tech Campus in Eindhoven."
     },
     price: {
-      en: "Intensive week (5 days) €5,315 excl. VAT, overnight stay extra. Evening course in Eindhoven €1,170 excl. VAT (€1,285 if VAT-exempt) for 12 two-hour lessons over 6 weeks, groups of 5.",
-      zh: "一週密集班（5 天）€5,315（未稅），住宿另計。恩荷芬晚間課 12 堂 × 2 小時、為期 6 週、5 人小班，€1,170（未稅；免稅身分 €1,285）。",
-      nl: "Intensieve week (5 dagen): €5.315 zonder btw. Overnachten kost extra. Avondcursus in Eindhoven: €1.170 zonder btw (€1.285 als je geen btw betaalt), 12 lessen van 2 uur in 6 weken, groepen van 5."
+      en: "Intensive week (5 days) €5,485 excl. VAT, overnight stay extra. Evening course in Eindhoven €1,170 excl. VAT (€1,285 if VAT-exempt) for 12 two-hour lessons over 6 weeks, groups of 5.",
+      zh: "一週密集班（5 天）€5,485（未稅），住宿另計。恩荷芬晚間課 12 堂 × 2 小時、為期 6 週、5 人小班，€1,170（未稅；免稅身分 €1,285）。",
+      nl: "Intensieve week (5 dagen): €5.485 zonder btw. Overnachten kost extra. Avondcursus in Eindhoven: €1.170 zonder btw (€1.285 als je geen btw betaalt), 12 lessen van 2 uur in 6 weken, groepen van 5."
     }
   },
   {
@@ -1116,7 +1116,7 @@ window.RESOURCES = [
     formats: ["inperson"],
     focus: ["speaking", "listening", "reading", "writing", "grammar", "exam"],
     levels: ["A0", "B2"],
-    cost: [0, 515],
+    cost: [0, 615],
     hours: [16, 50],
     url: "https://www.sagenn.nl/educatie",
     note: {
@@ -1125,9 +1125,9 @@ window.RESOURCES = [
       nl: "Een school voor volwassenen. Cursussen Nederlands van A0 tot B2, lessen lezen en schrijven, inburgering en voorbereiding op het Staatsexamen. Na elke cursus doe je een niveautest."
     },
     price: {
-      en: "€415 a month for 2 lessons a week, €515 for 3, from 3 months. Includes intake test, personal advice and materials. Labour market orientation course €315 a month. DUO loan possible if you're required to do inburgering. Free lessons if you aren't, in Alphen aan den Rijn, Midden-Holland, Midden-Utrecht, Zaanstreek-Waterland, Zuid-Kennemerland/IJmond, Rotterdam Rijnmond and Noordoost-Brabant.",
-      zh: "每月 €415（每週 2 堂）或 €515（3 堂），至少報名 3 個月，含入學測驗、個人諮詢與教材。荷蘭就業市場導向課程每月 €315。融入義務者可申請 DUO 貸款。非融入義務者在 Alphen aan den Rijn、Midden-Holland、Midden-Utrecht、Zaanstreek-Waterland、Zuid-Kennemerland/IJmond、鹿特丹大區與 Noordoost-Brabant 可免費上課。",
-      nl: "€415 per maand voor 2 lessen per week, €515 voor 3. Minimaal 3 maanden. Met test, advies en lesmateriaal. Cursus over werk (ONA): €315 per maand. Moet je inburgeren? Dan kun je lenen bij DUO. Moet je niet inburgeren? Dan zijn de lessen gratis in Alphen aan den Rijn, Midden-Holland, Midden-Utrecht, Zaanstreek-Waterland, Zuid-Kennemerland/IJmond, Rotterdam Rijnmond en Noordoost-Brabant."
+      en: "€415 a month for 2 lessons a week, €515 for 3, €615 for 4, from 3 months. Includes intake test, personal advice and materials. Labour market orientation course €315 a month. DUO loan possible if you're required to do inburgering. Free lessons if you aren't, in Alphen aan den Rijn, Midden-Holland, Midden-Utrecht, Zaanstreek-Waterland, Zuid-Kennemerland/IJmond, Rotterdam Rijnmond and Noordoost-Brabant.",
+      zh: "每月 €415（每週 2 堂）、€515（3 堂）或 €615（4 堂），至少報名 3 個月，含入學測驗、個人諮詢與教材。荷蘭就業市場導向課程每月 €315。融入義務者可申請 DUO 貸款。非融入義務者在 Alphen aan den Rijn、Midden-Holland、Midden-Utrecht、Zaanstreek-Waterland、Zuid-Kennemerland/IJmond、鹿特丹大區與 Noordoost-Brabant 可免費上課。",
+      nl: "€415 per maand voor 2 lessen per week, €515 voor 3, €615 voor 4. Minimaal 3 maanden. Met test, advies en lesmateriaal. Cursus over werk (ONA): €315 per maand. Moet je inburgeren? Dan kun je lenen bij DUO. Moet je niet inburgeren? Dan zijn de lessen gratis in Alphen aan den Rijn, Midden-Holland, Midden-Utrecht, Zaanstreek-Waterland, Zuid-Kennemerland/IJmond, Rotterdam Rijnmond en Noordoost-Brabant."
     }
   },
   {
@@ -1333,9 +1333,9 @@ window.RESOURCES = [
       nl: "Een docent Nederlands met taaltrajecten: 1-op-1-begeleiding voor wie al Nederlands spreekt, maar natuurlijker en met meer zelfvertrouwen wil praten. Ook privélessen en duolessen, groepscursussen B2, een online leesclub, praatclubs en een podcast."
     },
     price: {
-      en: "1-on-1 coaching (90-minute sessions with feedback and assignments in between): 3 months with 7 sessions €1,295, 5 months with 10 sessions €2,095, 6 months with 12 sessions €2,995. Private lessons incl. VAT: 10 h €1,028 (use within 3 months), 15 h €1,306 (6 months), 20 h €1,573 (9 months). Duo lessons €320–450 per person. B2 group course €450 excl. VAT. Book club €200 for 8 online sessions. Conversation club €90–120.",
-      zh: "一對一口說教練課程（每次 90 分鐘，課與課之間有回饋與作業）：3 個月 7 次 €1,295、5 個月 10 次 €2,095、6 個月 12 次 €2,995。一對一課（含稅）：10 小時 €1,028（3 個月內用完）、15 小時 €1,306（6 個月）、20 小時 €1,573（9 個月）。雙人課每人 €320–450。B2 團體課 €450（未稅）。讀書會 8 堂線上課 €200。會話俱樂部 €90–120。",
-      nl: "Taaltraject (1-op-1, sessies van 90 minuten, met feedback en opdrachten tussendoor): 3 maanden met 7 sessies €1.295, 5 maanden met 10 sessies €2.095, 6 maanden met 12 sessies €2.995. Privéles met btw: 10 uur €1.028 (binnen 3 maanden), 15 uur €1.306 (6 maanden), 20 uur €1.573 (9 maanden). Duoles €320–450 per persoon. Groepscursus B2 €450 zonder btw. Leesclub €200 voor 8 online keren. Praatclub €90–120."
+      en: "1-on-1 coaching (90-minute sessions with feedback and assignments in between): 3 months with 7 sessions €1,295, 5 months with 10 sessions €2,095, 6 months with 12 sessions €2,995. Private lessons incl. VAT: 10 h €1,028 (use within 3 months), 15 h €1,306 (6 months), 20 h €1,573 (9 months). Duo lessons €320–450 per person. B2 group course €450 excl. VAT. Book club €200 for 8 online sessions. Conversation club: 12 weeks, 4 lessons a month in groups of up to 4; the price is not on the website.",
+      zh: "一對一口說教練課程（每次 90 分鐘，課與課之間有回饋與作業）：3 個月 7 次 €1,295、5 個月 10 次 €2,095、6 個月 12 次 €2,995。一對一課（含稅）：10 小時 €1,028（3 個月內用完）、15 小時 €1,306（6 個月）、20 小時 €1,573（9 個月）。雙人課每人 €320–450。B2 團體課 €450（未稅）。讀書會 8 堂線上課 €200。會話俱樂部：為期 12 週，每月 4 堂，每組最多 4 人；網站未公布價格。",
+      nl: "Taaltraject (1-op-1, sessies van 90 minuten, met feedback en opdrachten tussendoor): 3 maanden met 7 sessies €1.295, 5 maanden met 10 sessies €2.095, 6 maanden met 12 sessies €2.995. Privéles met btw: 10 uur €1.028 (binnen 3 maanden), 15 uur €1.306 (6 maanden), 20 uur €1.573 (9 maanden). Duoles €320–450 per persoon. Groepscursus B2 €450 zonder btw. Leesclub €200 voor 8 online keren. Praatclub: 12 weken, 4 lessen per maand, maximaal 4 mensen. De prijs staat niet op de website."
     }
   },
   {
@@ -1583,19 +1583,19 @@ window.RESOURCES = [
     formats: ["online", "inperson"],
     focus: ["speaking", "listening", "reading", "writing", "grammar"],
     levels: ["A1", "B2"],
-    cost: [250, 500],
+    cost: [15, 500],
     hours: [3, 8],
     url: "https://www.diveintodutch.nl/",
     instagram: "https://www.instagram.com/diveintodutch/",
     note: {
-      en: "A calm, structured 4-month 1:1 coaching programme: 14 online sessions of 50 minutes (or 12 plus 2 coffee sessions in The Hague, Leiden, Delft or Alphen aan den Rijn), homework, a weekly check-in, group meet-ups with other students, the Taalcompleet book with its online platform, and access to the Dive into Dutch Club. Small-group lessons too.",
-      zh: "平穩、有結構的 4 個月一對一教練課程：14 堂 50 分鐘線上課（或 12 堂線上課加 2 次在海牙、萊登、台夫特或 Alphen aan den Rijn 的咖啡課），附作業、每週一次進度確認、學員聚會、Taalcompleet 課本與線上練習平台，以及 Dive into Dutch Club 會員資格。另有小班課。",
-      nl: "Rustige, duidelijke coaching van 4 maanden, alleen met de docent: 14 online lessen van 50 minuten (of 12, plus 2 keer koffie in Den Haag, Leiden, Delft of Alphen aan den Rijn). Met huiswerk, elke week een check-in, bijeenkomsten met andere studenten, het boek Taalcompleet met website, en de Dive into Dutch Club. Ook lessen in kleine groepen."
+      en: "Calm, personal 1:1 coaching for 4 or 6 months: 14 or 21 online sessions of 50 minutes, a weekly check-in, small preparation tasks and a coursebook with online platform. Coffee sessions in The Hague, Leiden, Delft or Alphen aan den Rijn are optional. Also weekly online group courses: Dip into Dutch (A0–A2, max. 20 people) and Spreekflow (speaking, A2–B2, max. 4 people), plus Deep Dive, a monthly online class on one tricky topic (A2+).",
+      zh: "平穩、個人化的一對一教練課程，為期 4 或 6 個月：14 或 21 堂 50 分鐘線上課，附每週一次進度確認、課前小任務，以及課本與線上練習平台。可加選在海牙、萊登、台夫特或 Alphen aan den Rijn 的咖啡課。另有每週一次的線上團體課：Dip into Dutch（A0–A2，最多 20 人）與 Spreekflow（口說課，A2–B2，最多 4 人），以及每月一次、專講一個難點的線上課 Deep Dive（A2 以上）。",
+      nl: "Rustige, persoonlijke coaching van 4 of 6 maanden, alleen met de docent: 14 of 21 online lessen van 50 minuten. Met elke week een check-in, kleine opdrachten en een boek met website. Je kunt ook samen koffie drinken in Den Haag, Leiden, Delft of Alphen aan den Rijn. Er zijn ook online groepslessen, één keer per week: Dip into Dutch (A0–A2, maximaal 20 mensen) en Spreekflow (spreken, A2–B2, maximaal 4 mensen). Deep Dive is een online les per maand over één moeilijk onderwerp (vanaf A2)."
     },
     price: {
-      en: "1:1 programme: 4 months from €1,899, including book and club access. Coffee sessions cost extra. Group programme €999 for 4 months (14 online sessions of 75 minutes).",
-      zh: "一對一課程：4 個月 €1,899 起，含課本與俱樂部資格。咖啡課需另付費。小班課程 4 個月 €999（14 次線上課，每次 75 分鐘）。",
-      nl: "Coaching: 4 maanden vanaf €1.899, met boek en club. De koffieafspraken kosten extra. Groepsprogramma: €999 voor 4 maanden (14 online lessen van 75 minuten)."
+      en: "1:1 coaching: 4 months €1,899 or 6 months €2,749, coursebook included (€1,999 or €2,899 with 2 or 3 coffee sessions). Dip into Dutch: €99 for 5 weekly lessons, €179 for 10. Spreekflow: €149 for 5 weekly lessons, €279 for 10. Deep Dive: €14.99 per class, or €129 for 12.",
+      zh: "一對一教練課程：4 個月 €1,899 或 6 個月 €2,749，含課本（含 2 或 3 次咖啡課為 €1,999 或 €2,899）。Dip into Dutch：5 堂（每週一堂）€99，10 堂 €179。Spreekflow：5 堂（每週一堂）€149，10 堂 €279。Deep Dive：每堂 €14.99，12 堂 €129。",
+      nl: "Coaching: 4 maanden €1.899 of 6 maanden €2.749, met boek (met 2 of 3 koffieafspraken: €1.999 of €2.899). Dip into Dutch: €99 voor 5 lessen, €179 voor 10. Spreekflow: €149 voor 5 lessen, €279 voor 10. Deep Dive: €14,99 per les of €129 voor 12 lessen."
     }
   },
   {
