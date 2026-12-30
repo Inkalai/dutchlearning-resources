@@ -2000,5 +2000,25 @@ window.RESOURCES = [
       nl: "Luister gratis naar Belgische radio op internet. Je hoeft geen account te maken. Er zijn meer dan 140 zenders in het Nederlands, van VRT (Radio 1, Radio 2, Studio Brussel, MNM, Klara) tot lokale zenders in Vlaanderen. Kies een taal (Nederlands), een soort muziek, nieuws en gesprekken, of een stad. Zo hoor je het Vlaams uit je regio. Op praatradio praten ze snel, dus dat is goed vanaf B1. Muziekzenders kun je op elk niveau op de achtergrond aanzetten."
     },
     price: { en: "Free, no registration needed.", zh: "免費，不需註冊。", nl: "Gratis. Je hoeft je niet te registreren." }
+  },
+  {
+    id: "dutchgo",
+    name: "DutchGo",
+    categories: ["practice"],
+    region: "online",
+    variants: ["nl"],
+    cities: [],
+    formats: ["self"],
+    focus: ["reading", "listening", "grammar", "writing", "exam"],
+    levels: ["A1", "C2"],
+    cost: [0, 0],
+    hours: [2, 20],
+    url: "https://dutchgo.pages.dev/",
+    note: {
+      en: "A free Dutch study website. Reading lessons from beginner to proficient, each with Dutch audio, tap-a-word English meanings, a grammar box and a short quiz. Also a grammar lab with worked examples where you build and check your own sentences, KNM practice for the inburgering exam, and writing practice for inburgering A2 and Staatsexamen NT2 B1 with templates and model answers. No account needed.",
+      zh: "免費的荷語自學網站。閱讀課從初學到精通程度，每課都有荷語音檔、點一下單字就能看英文意思、文法說明和小測驗。另有文法練習區（附例句解說，可以自己造句並檢查）、入籍考試的 KNM 練習，以及針對入籍考試 A2 和 Staatsexamen NT2 B1 寫作的練習，附範本和範例答案。不需註冊。",
+      nl: "Een gratis website om Nederlands te leren. Er zijn leesteksten van beginner tot gevorderd. Bij elke tekst hoort Nederlandse audio. Je klikt op een woord en ziet de Engelse betekenis. Er is ook een stukje grammatica en een korte quiz. Verder is er een grammaticalab: je leest voorbeelden en maakt zelf zinnen. Er is oefening voor KNM (inburgering) en voor schrijven op A2 (inburgering) en B1 (Staatsexamen NT2), met voorbeelden. Je hebt geen account nodig."
+    },
+    price: { en: "Free.", zh: "免費。", nl: "Gratis." }
   }
 ];
