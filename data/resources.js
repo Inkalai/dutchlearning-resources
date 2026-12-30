@@ -2004,7 +2004,8 @@ window.RESOURCES = [
   {
     id: "dutchgo",
     name: "DutchGo",
-    categories: ["practice"],
+    kind: "app",
+    categories: ["app", "practice"],
     region: "online",
     variants: ["nl"],
     cities: [],
